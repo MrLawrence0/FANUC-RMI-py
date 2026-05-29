@@ -1,0 +1,14 @@
+# FANUC 版权手册
+B-84184EN_02.PDF
+manual.txt
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Claude 会话数据
+.claude/
+
+# 临时文件
+tmp/
